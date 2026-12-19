@@ -1,0 +1,13 @@
+{
+  "name": "chs-auth-source",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "bun run --cwd packages/app-origin build && bun run --cwd packages/auth build && bun run --cwd packages/auth-d1 build",
+    "typecheck": "bun run --cwd packages/app-origin typecheck && bun run --cwd packages/auth typecheck && bun run --cwd packages/auth-d1 typecheck",
+    "test": "bun run --cwd packages/app-origin test && bun run --cwd packages/auth test && bun run --cwd packages/auth-d1 test",
+    "verify": "bash verify.sh"
+  }
+}
